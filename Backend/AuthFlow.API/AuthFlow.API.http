@@ -1,0 +1,6 @@
+@AuthFlow.API_HostAddress = http://localhost:5224
+
+GET {{AuthFlow.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
